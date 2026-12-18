@@ -1,0 +1,14 @@
+{
+  "name": "apt",
+  "owner": {
+    "name": "Jahel Cuadrado"
+  },
+  "plugins": [
+    {
+      "name": "apt-test-guard",
+      "source": "./mods/apt-test-guard",
+      "description": "Enforces the Testing Budget: blocks device commands after 2 environment failures."
+    }
+  ],
+  "description": "APT template mods: testing budget guard."
+}

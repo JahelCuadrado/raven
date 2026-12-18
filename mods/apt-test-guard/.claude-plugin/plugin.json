@@ -1,0 +1,9 @@
+{
+  "name": "apt-test-guard",
+  "version": "0.1.0",
+  "description": "Enforces the Testing Budget: after 2 device environment failures, blocks further device commands and hands the tests to the user.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Jahel Cuadrado"
+  }
+}
